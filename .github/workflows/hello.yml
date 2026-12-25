@@ -1,6 +1,7 @@
 # This is workflow name
 name: Hello
 
+# run on a triger
 on:
  push:
   branches: [main]
@@ -10,6 +11,7 @@ jobs:
 
 # this is name of the job
   greet:
+# this is github runner, each job runs on a runner
    runs-on: ubuntu-latest
    steps:
      - name: say hello to users
