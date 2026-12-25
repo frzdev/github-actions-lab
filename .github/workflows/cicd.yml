@@ -5,25 +5,25 @@ on:
 
 jobs:
  code:
-  run-on: ubuntu-latest
+  runs-on: ubuntu-latest
   steps:
    - name: checkout code
      run: echo "Code Clone from Github"
  
    build:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
      - name: Build Docker Container
        run: "Docker Container Build"
       
    test:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Test the container
         run: echo "testing the container"
 
    deploy:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
     - name: Deploying the app
       run: echo "Docker compose deployed the app"
